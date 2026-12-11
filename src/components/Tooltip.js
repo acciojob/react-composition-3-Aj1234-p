@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import '../styles/App.css';
+import './styles/style.css'
 
 function Tooltip({text}){
+    text = "this is another tooltip";
     const [isHovered,setIsHovered] = useState(false);
     const tooltipTextContainer = isHovered ? "tooltip-text-container" : "";
     return(
@@ -10,7 +11,6 @@ function Tooltip({text}){
               <div 
                onMouseEnter={()=>setIsHovered(true)}
                onMouseLeave={()=>setIsHovered(false)}
-               className='tooltip'
               >
                 {  
                   isHovered &&
