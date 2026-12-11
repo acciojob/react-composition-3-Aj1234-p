@@ -1,13 +1,19 @@
-
-import React from "react";
-import './../styles/App.css';
-
-const App = () => {
-  return (
-    <div>
-        {/* Do not remove the main div */}
-    </div>
-  )
+import '../styles/App.css';
+import Tooltip from './Tooltip.jsx';
+function App(){
+   const text = "This is another tooltip";
+   return (
+      <>
+        <div className="container">
+          <div className="tooltip">
+            <p className="tooltiptext">This is a tooltip</p>
+          </div>
+           <h2>Hover over me</h2>
+           <div className="line"></div>
+        </div>
+        <Tooltip text={text}></Tooltip>
+      </>
+   )
 }
 
-export default App
+export default App;

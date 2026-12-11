@@ -1,1 +1,59 @@
+body{
+  height: 100vh;
+  width: 100vw;
+  padding: 20px;
+}
 
+.container{
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   align-items: center;
+   position: relative;
+}
+
+.tooltip{
+  height: 100px;
+  width: 150px;
+  background-color: red;
+  border-radius: 6px;
+}
+
+.tooltip-text-container{
+  height: 120px;
+  width: 180px;
+  background-color: red;
+  border-radius: 6px;
+}
+
+
+
+.tooltiptext{
+  color: white;
+  font-size: 30px;
+  text-align: center;
+  padding-top: 0px;
+  font-weight: 500;
+}
+
+.line{
+  content: "";
+  width: 25%;
+  height: 2px;
+  position: absolute;
+  bottom: 0px;
+  background-color: rgb(207, 207, 243);
+}
+
+.tooltip-line{
+  content: "";
+  width: 25%;
+  height: 2px;
+  position: absolute;
+  bottom: 0px;
+  background-color: rgb(207, 207, 243);
+}
+
+.tooltip-heading{
+  padding-left: 20px;
+}
