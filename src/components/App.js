@@ -5,7 +5,7 @@ function App(){
    return (
       <>
         <div className="container">
-          <div className="tooltip">
+          <div>
             <p className="tooltiptext">This is a tooltip</p>
           </div>
            <h2>Hover over me</h2>
