@@ -8,6 +8,7 @@ function Tooltip({text}){
       <>
          <div className="container">
               <div 
+               className='tooltip'
                onMouseEnter={()=>setIsHovered(true)}
                onMouseLeave={()=>setIsHovered(false)}
               >
