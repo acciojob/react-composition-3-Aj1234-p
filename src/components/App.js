@@ -1,17 +1,17 @@
 import './styles/style.css';
 import Tooltip from './Tooltip.jsx';
 function App(){
-   const text = "This is a tooltip";
    return (
       <>
         <div className="container">
           <div className="tooltip">
             <p className="tooltiptext">{text}</p>
           </div>
-           <h2>Hover over me</h2>
            <div className="line"></div>
         </div>
-        <Tooltip text={text}></Tooltip>
+        <Tooltip text = "This is another tooltip">
+          <button>Hover over me</button>
+        </Tooltip>
       </>
    )
 }
