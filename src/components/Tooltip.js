@@ -1,23 +1,22 @@
 import { useState } from 'react';
-import './styles/style.css'
+import './styles/style.css';
 
-function Tooltip({text,children}){
-    text = "this is another tooltip";
-    const [isHovered,setIsHovered] = useState(false);
-    return(
-      <>
-         <div className="tooltip">
-              <div 
-               onMouseEnter={()=>setIsHovered(true)}
-               onMouseLeave={()=>setIsHovered(false)}
-              >
-                {children}
-                {isHovered && <p className="tooltiptext">{text}</p>}
-              </div>  
-              <h2  className='tooltip-heading'>Hover over me to see another tooltip</h2>
-              <div className="tooltip-line"></div>
-         </div>
-      </>
-    )
+function Tooltip({ text, children }) {
+  const [isVisible, setIsVisible] = useState(false);
+
+  const showTooltip = () => setIsVisible(true);
+  const hideTooltip = () => setIsVisible(false);
+
+  return (
+    <div
+      className="tooltip"
+      onMouseEnter={showTooltip}
+      onMouseLeave={hideTooltip}
+    >
+      {children}
+      {isVisible && <span className="tooltiptext">{text}</span>}
+    </div>
+  );
 }
+
 export default Tooltip;
